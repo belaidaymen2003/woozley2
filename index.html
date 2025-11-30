@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Woosley - Learn, Play & Save the Planet</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&family=Comfortaa:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="header-section">
+      <div class="header-decoration"></div>
+
+      <div class="header-container">
+        <div class="header-content">
+          <!-- Logo -->
+          <div class="logo-wrapper">
+            <a href="#" class="logo-link">
+              <img
+                src="assets/woosley.png?format=webp&width=800"
+                alt="Woosley Company Logo"
+                class="logo-image"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav">
+            <ul class="nav-list">
+              <li><a href="#" class="nav-link">What We Do</a></li>
+              <li><a href="#" class="nav-link">Programs</a></li>
+              <li><a href="#" class="nav-link">Get Involved</a></li>
+              <li><a href="#" class="nav-link">Resources</a></li>
+              <li><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <!-- CTA & Mobile Menu Button -->
+          <div class="header-actions">
+            <a href="#" class="cta-button desktop-only">Join Us</a>
+
+            <button
+              class="mobile-menu-btn"
+              id="mobileMenuBtn"
+              aria-label="Toggle mobile menu"
+            >
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobileNav">
+          <ul class="mobile-nav-list">
+            <li><a href="#" class="mobile-nav-link">What We Do</a></li>
+            <li><a href="#" class="mobile-nav-link">Programs</a></li>
+            <li><a href="#" class="mobile-nav-link">Get Involved</a></li>
+            <li><a href="#" class="mobile-nav-link">Resources</a></li>
+            <li><a href="#" class="mobile-nav-link">Contact</a></li>
+            <li><a href="#" class="mobile-nav-link mobile-cta">Join Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Initial Scroll -->
+      <button
+          class="init-scroll"
+          id="initScroll"
+          aria-label="Previous slide"
+          onclick="scrollToTop()"
+
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="carousel-wrapper">
+        <div class="carousel-container" id="carouselContainer">
+          <!-- Slide 1 -->
+          <div class="carousel-slide" data-slide="0">
+            <div
+              class="slide-background"
+              style="
+                background: linear-gradient(
+                    to bottom right,
+                    hsla(195, 100%, 94%, 0.50),
+                    hsla(210, 100%, 65%, 0.50)
+                  ),
+                  url(assets/backgrounds/istockphoto-1144234644-612x612.jpg)
+                    no-repeat center/cover;
+              "
+            >
+              <div class="slide-decorations">
+                <div class="decoration decoration-cloud-1"></div>
+                <div class="decoration decoration-cloud-2"></div>
+                <svg
+                  class="decoration decoration-sun"
+                  width="80"
+                  height="80"
+                  viewBox="0 0 100 100"
+                >
+                  <circle cx="50" cy="50" r="40" fill="currentColor" />
+                  <line
+                    x1="50"
+                    y1="10"
+                    x2="50"
+                    y2="0"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="90"
+                    y1="50"
+                    x2="100"
+                    y2="50"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                </svg>
+              </div>
+              <div class="slide-content">
+                <h2 class="slide-title">Welcome to Woosley!</h2>
+                <h3 class="slide-subtitle">Learn, Play & Save the Planet!</h3>
+                <a href="#" class="slide-button">Start Learning</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide" data-slide="1">
+            <div
+              class="slide-background"
+              style="
+                background: linear-gradient(
+                    to bottom right,
+                    hsla(120, 73%, 75%, 0.50),
+                    hsl(120, 55%, 39%, 0.50)
+                  ),
+                  url(assets/backgrounds/istockphoto-1435661969-612x612.jpg)
+                    no-repeat center/cover;
+              "
+            >
+              <div class="slide-decorations">
+                <svg
+                  class="decoration decoration-wave"
+                  viewBox="0 0 1200 200"
+                  preserveAspectRatio="none"
+                >
+                  <path
+                    d="M0,100 Q300,0 600,100 T1200,100 L1200,200 L0,200 Z"
+                    fill="rgba(255,255,255,0.3)"
+                  />
+                </svg>
+                <div class="decoration decoration-bin-1"></div>
+                <div class="decoration decoration-bin-2"></div>
+              </div>
+              <div class="slide-content">
+                <h2 class="slide-title">Waste Warriors</h2>
+                <h3 class="slide-subtitle">Transform Trash Into Treasure</h3>
+                <a href="#" class="slide-button">Join the Adventure</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide" data-slide="2">
+            <div
+              class="slide-background"
+              style="
+                background: linear-gradient(
+                    to bottom right,
+                    hsla(48, 100%, 80%, 0.50),
+                    hsla(51, 100%, 50%, 0.50)
+                  ),
+                  url(assets/backgrounds/istockphoto-637831722-612x612.jpg)
+                    no-repeat center/cover;
+              "
+            >
+              <div class="slide-decorations">
+                <svg
+                  class="decoration decoration-recycle"
+                  width="80"
+                  height="80"
+                  viewBox="0 0 100 100"
+                >
+                  <path
+                    d="M50,10 A40,40 0 1,1 48,10"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    fill="none"
+                  />
+                  <path d="M50,30 L65,50 L50,65 Z" fill="currentColor" />
+                </svg>
+                <div class="decoration decoration-shape-1"></div>
+                <div class="decoration decoration-shape-2"></div>
+              </div>
+              <div class="slide-content">
+                <h2 class="slide-title">Make a Difference</h2>
+                <h3 class="slide-subtitle">Every Kid Can Be a Hero!</h3>
+                <a href="#" class="slide-button">Explore More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <button
+          class="carousel-control carousel-prev"
+          id="carouselPrev"
+          aria-label="Previous slide"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button
+          class="carousel-control carousel-next"
+          id="carouselNext"
+          aria-label="Next slide"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="carousel-indicators" id="carouselIndicators">
+        <button class="indicator active" data-index="0"></button>
+        <button class="indicator" data-index="1"></button>
+        <button class="indicator" data-index="2"></button>
+      </div>
+    </section>
+
+    <!-- Waste Wise Kids Section -->
+    <section class="waste-wise-section">
+      <div class="container">
+        <div class="waste-wise-grid">
+          <!-- Left Column -->
+          <div class="waste-wise-content">
+            <div>
+              <h2 class="section-title">
+                Leading a new generation of
+                <span class="title-highlight">eco-warriors</span>
+              </h2>
+            </div>
+
+            <div class="separator-line"></div>
+
+            <p class="section-description">
+              WOOZLEY is an educational initiative created to inspire children
+              to take part in protecting the planet. Our program teaches kids
+              aged 4–12 about waste management, recycling, and eco-friendly
+              habits. Through fun activities, simple explanations, and
+              interactive learning, WOOZLEY helps children understand how their
+              daily choices can make a big difference for the environment.
+            </p>
+
+            <div class="quote-box">
+              <p class="quote-text">
+                "WOOZLEY learn to think about waste and not just throw it away;
+              </p>
+              <p class="quote-text">
+                To reuse, repurpose or recycle things is always the better way!"
+              </p>
+            </div>
+
+            <a
+              href="/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="action-button"
+            >
+              <span>Find out more</span>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Column - Image -->
+          <div class="waste-wise-image">
+            <div class="image-frame">
+              <img
+                src="assets/woosley.png"
+                alt="Waste Wise Kids founder"
+                class="founder-image"
+              />
+            </div>
+            <div class="floating-shapes">
+              <div class="float-shape float-shape-1"></div>
+              <div class="float-shape float-shape-2"></div>
+              <div class="float-shape float-shape-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section">
+      <div class="education-wave-top"></div>
+
+      <div class="container">
+        <div class="education-content">
+          <h2 class="section-title text-center">
+            <span>Education is key to solving the</span>
+            <span class="title-accent">waste crisis</span>
+          </h2>
+
+          <div class="separator-line center"></div>
+
+          <p class="section-description text-center">
+            With a mission to support environmental education, WOOZLEY helps
+            schools introduce young students to the importance of proper waste
+            management. Children discover that landfill is not a long-term
+            solution and that every item thrown away has an impact. At a time
+            when waste statistics grow more concerning each year, WOOZLEY
+            empowers kids to make smarter, greener choices.
+          </p>
+
+          <div class="stat-card">
+            <div class="stat-number">222.9</div>
+            <div class="stat-label">million tonnes</div>
+            <p class="stat-description">
+              The total waste generated in Algeria in 2018. An increase of 4.2%
+              from the 214.0 million tonnes generated in 2013.
+            </p>
+            <div class="stat-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Knowledge Section -->
+    <section
+      class="knowledge-section"
+      style="
+        background-image: linear-gradient(
+            rgba(135, 56, 148, 0.9),
+            rgba(135, 56, 148, 0.85)
+          ),
+          url('https://mlngikhs76ky.i.optimole.com/w:auto/h:auto/q:mauto/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/bbc-video-BG.png');
+        background-blend-mode: overlay;
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="container">
+        <div class="knowledge-content">
+          <h2 class="section-title text-center text-white">
+            <span>Giving children the</span>
+            <span class="knowledge-highlight">knowledge</span>
+            <span>to make a difference</span>
+          </h2>
+
+          <div class="separator-line center"></div>
+
+          <p class="section-description text-center text-white">
+            WOOZLEY empowers children by showing them how simple actions like
+            recycling or repurposing old items can protect the environment. The
+            program encourages young learners to look closely at the waste they
+            create and find creative ways to reduce it. We teach them to
+            challenge unnecessary waste through the ideas of “rethink” and
+            “refuse.” This mindset spreads naturally from kids to parents,
+            schools, and the broader community, creating a strong positive
+            social impact.
+          </p>
+
+          <a
+            href="/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="action-button knowledge-button"
+          >
+            <span>Find out more</span>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+     
+    </section>
+
+    <!-- Get Involved Section -->
+    <section
+      class="get-involved-section"
+      style="
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.3)
+          ),
+          url('https://mlngikhs76ky.i.optimole.com/w:auto/h:auto/q:mauto/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/CTA.jpg');
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="get-involved-wave-top"></div>
+
+      <div class="container">
+        <div class="get-involved-content">
+          <p class="get-involved-label">WOOSLEY</p>
+          <h2 class="get-involved-title">Get involved</h2>
+          <div class="separator-line center"></div>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button-large"
+          >
+            Join Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="container">
+        <h2 class="section-title text-center">Our Waste Wise Kids</h2>
+
+        <div class="gallery-grid">
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-wide"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:1440/h:1080/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/BBCphoto1.jpg"
+              alt="BBC photo 1"
+            />
+            <div class="gallery-overlay">
+              <p>BBCphoto1</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:640/h:339/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/RubbishRobotComp-e1585980531503.jpg"
+              alt="Rubbish robot"
+            />
+            <div class="gallery-overlay">
+              <p>RubbishRobotComp</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-wide"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:1440/h:1080/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/BBCphoto2.jpg"
+              alt="BBC photo 2"
+            />
+            <div class="gallery-overlay">
+              <p>BBCphoto2</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-tall"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:240/h:320/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/IMG_6014-rotated.jpg"
+              alt="IMG_6014"
+            />
+            <div class="gallery-overlay">
+              <p>IMG_6014</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-tall"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:240/h:320/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/03/IMG_6017-rotated.jpg"
+              alt="IMG_6017"
+            />
+            <div class="gallery-overlay">
+              <p>IMG_6017</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-tall"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:898/h:1080/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/04/coracastle-scaled-e1585964491590.jpg"
+              alt="Repurposing Coras Castle"
+            />
+            <div class="gallery-overlay">
+              <p>Coras Castle</p>
+            </div>
+          </a>
+
+          <a
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-item gallery-item-tall"
+          >
+            <img
+              src="https://mlngikhs76ky.i.optimole.com/w:810/h:1080/q:eco/f:best/ig:avif/https://wastewisekids.org/wp-content/uploads/2020/04/wwkmimibookornament.jpg"
+              alt="WWK MiMi Book Ornament"
+            />
+            <div class="gallery-overlay">
+              <p>WWK MiMi Book Ornament</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+      <div class="footer-decorations"></div>
+
+      <div class="footer-content">
+        <div class="footer-grid">
+          <!-- Brand Column -->
+          <div class="footer-column footer-brand">
+            <a
+              href="/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-logo"
+            >
+              <img
+                src="assets/woosley.png"
+                alt="Woosley"
+              />
+            </a>
+            <p class="footer-text">
+              Teaching children to think, act, and make a difference for our
+              planet.
+            </p>
+          </div>
+
+          <!-- Explore Column -->
+          <div class="footer-column">
+            <h3 class="footer-heading">Explore</h3>
+            <nav class="footer-nav">
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>What we do</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>Membership</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>Schools</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </nav>
+          </div>
+
+          <!-- Community Column -->
+          <div class="footer-column">
+            <h3 class="footer-heading">Community</h3>
+            <nav class="footer-nav">
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>News</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>WWKids club</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                <span>Contact us</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </nav>
+          </div>
+
+          <!-- Newsletter Column -->
+          <div class="footer-column">
+            <h3 class="footer-heading newsletter-heading">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 5L2 7"></path>
+              </svg>
+              Newsletter
+            </h3>
+            <p class="footer-text">
+              Get updates on our latest programs and news.
+            </p>
+
+ 
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © <span id="currentYear">2025</span> Woozley. All rights
+            reserved.
+          </p>
+          <div class="footer-bottom-links">
+            <a
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+              >Visit Website</a
+            >
+            <a
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+              >Get in Touch</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
